@@ -2,14 +2,13 @@ import streamlit as st
 import time
 import random
 
-# --- Configuration and Setup ---
 st.set_page_config(
     page_title="Study Buddy AI Chatbot",
     layout="centered",
     initial_sidebar_state="collapsed"
 )
 
-# --- 1. LLM Simulation Function (Placeholder for LLaMA Integration) ---
+#1. LLM Simulation Function (Placeholder for LLaMA Integration) 
 def get_llm_response(prompt):
     """
     Placeholder function to simulate the LLaMA-based LLM response.
@@ -32,7 +31,7 @@ def get_llm_response(prompt):
     # Generic academic response for other inputs
     return f"I hear you! As your Study Buddy, I'm ready to help you learn. What subject or topic are you working on right now?"
 
-# --- 2. Streamlit UI and Chat Logic ---
+#2. Streamlit UI and Chat Logic
 
 def main():
     st.title("🧠 Study Buddy: Your AI Academic Assistant")
@@ -74,7 +73,7 @@ def main():
 if __name__ == '__main__':
     main()
 
-# --- Design Suggestion (Custom CSS via Streamlit's markdown) ---
+# Design Suggestion (Custom CSS via Streamlit's markdown) ---
 # Note: Streamlit's theming handles mobile responsiveness well
 # Adding some basic custom styling here
 st.markdown("""
